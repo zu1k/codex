@@ -5,6 +5,9 @@
 > **会话调度**（thread / turn / task 的准入、排队、生命周期、中断、挂起、恢复）相关的修改。
 >
 > 每条变更均标注短 SHA 与上游 PR 号，便于回溯。
+>
+> **需要代码级细节**（改了哪些类型、函数、常量、控制流）请看配套文档：
+> [`request-session-scheduling-details.md`](./request-session-scheduling-details.md)。
 
 ---
 
